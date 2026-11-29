@@ -5,7 +5,7 @@
     <link>https://kychris.github.io/listening-queue-podcast/</link>
     <description>A private listening queue.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 17:43:21 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 18:01:09 -0500</lastBuildDate>
     <atom:link href="https://kychris.github.io/listening-queue-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Christian Yang</itunes:author>
     <itunes:block>Yes</itunes:block>
@@ -20,6 +20,42 @@
       <title>Christian's Listening Queue</title>
       <link>https://kychris.github.io/listening-queue-podcast/</link>
     </image>
+    <item>
+      <title>43 Lies You Have Been Told Your Whole Life</title>
+      <description>BOSS (The Unintuitive). Source: https://theunintuitive.com/p/43-lies-you-have-been-told-your-whole-life.</description>
+      <link>https://theunintuitive.com/p/43-lies-you-have-been-told-your-whole-life</link>
+      <enclosure url="https://kychris.github.io/listening-queue-podcast/episodes/43-lies-you-have-been-told-your-whole-life.mp3" length="6212160" type="audio/mpeg" />
+      <guid isPermaLink="false">gid://listening-queue/43-lies-you-have-been-told-your-whole-life</guid>
+      <pubDate>Sun, 29 Nov 2026 18:01:09 -0500</pubDate>
+      <itunes:duration>17:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>BOSS (The Unintuitive)</itunes:author>
+      <itunes:image href="https://kychris.github.io/listening-queue-podcast/art/43-lies-you-have-been-told-your-whole-life.jpg" />
+    </item>
+    <item>
+      <title>Regret Minimization (The Practical Way)</title>
+      <description>BOSS (The Unintuitive). Source: https://theunintuitive.com/p/will-you-regret-this-at-80.</description>
+      <link>https://theunintuitive.com/p/will-you-regret-this-at-80</link>
+      <enclosure url="https://kychris.github.io/listening-queue-podcast/episodes/regret-minimization-the-practical-way.mp3" length="1689840" type="audio/mpeg" />
+      <guid isPermaLink="false">gid://listening-queue/regret-minimization-the-practical-way</guid>
+      <pubDate>Sun, 29 Nov 2026 18:01:08 -0500</pubDate>
+      <itunes:duration>4:42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>BOSS (The Unintuitive)</itunes:author>
+      <itunes:image href="https://kychris.github.io/listening-queue-podcast/art/regret-minimization-the-practical-way.jpg" />
+    </item>
+    <item>
+      <title>Antidote to a Miserable Life</title>
+      <description>BOSS (The Unintuitive). Source: https://theunintuitive.com/p/antidote-to-a-miserable-life.</description>
+      <link>https://theunintuitive.com/p/antidote-to-a-miserable-life</link>
+      <enclosure url="https://kychris.github.io/listening-queue-podcast/episodes/antidote-to-a-miserable-life.mp3" length="8879472" type="audio/mpeg" />
+      <guid isPermaLink="false">gid://listening-queue/antidote-to-a-miserable-life</guid>
+      <pubDate>Sun, 29 Nov 2026 18:01:03 -0500</pubDate>
+      <itunes:duration>24:40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>BOSS (The Unintuitive)</itunes:author>
+      <itunes:image href="https://kychris.github.io/listening-queue-podcast/art/antidote-to-a-miserable-life.jpg" />
+    </item>
     <item>
       <title>The Content That Shaped Our 2026</title>
       <description>BOSS (The Unintuitive). Source: https://theunintuitive.com/p/the-content-that-shaped-our-2026.</description>
