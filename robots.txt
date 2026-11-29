@@ -1,2 +1,6 @@
+# Podcast apps such as Castro fetch this feed from their own servers.
+# A blanket Disallow makes well-behaved crawlers refuse the feed and
+# can cause subscribe/refresh to fail. The HTML index is already noindex,
+# and itunes:block keeps the show out of Apple's public directory.
 User-agent: *
-Disallow: /
+Allow: /
