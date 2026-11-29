@@ -5,7 +5,7 @@
     <link>https://kychris.github.io/listening-queue-podcast/</link>
     <description>A private listening queue.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 16:43:22 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 16:43:25 -0500</lastBuildDate>
     <atom:link href="https://kychris.github.io/listening-queue-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Christian Yang</itunes:author>
     <itunes:block>Yes</itunes:block>
@@ -20,6 +20,17 @@
       <title>Christian's Listening Queue</title>
       <link>https://kychris.github.io/listening-queue-podcast/</link>
     </image>
+    <item>
+      <title>The Rise and Fall and Rise of Islamic Caliphate in the Levant</title>
+      <description>Peter Turchin. Source: https://peterturchin.substack.com/p/the-rise-and-fall-and-rise-of-islamic.</description>
+      <link>https://peterturchin.substack.com/p/the-rise-and-fall-and-rise-of-islamic</link>
+      <enclosure url="https://kychris.github.io/listening-queue-podcast/episodes/the-rise-and-fall-and-rise-of-islamic-caliphate-in-the-levant.mp3" length="3679488" type="audio/mpeg" />
+      <guid isPermaLink="false">gid://listening-queue/the-rise-and-fall-and-rise-of-islamic-caliphate-in-the-levant</guid>
+      <pubDate>Sun, 29 Nov 2026 16:43:25 -0500</pubDate>
+      <itunes:duration>10:13</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Peter Turchin</itunes:author>
+    </item>
     <item>
       <title>Grain States, Horse Empires</title>
       <description>Peter Turchin. Source: https://peterturchin.substack.com/p/grain-states-horse-empires.</description>
