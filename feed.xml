@@ -5,7 +5,7 @@
     <link>https://kychris.github.io/listening-queue-podcast/</link>
     <description>A private listening queue.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 16:43:28 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 16:43:31 -0500</lastBuildDate>
     <atom:link href="https://kychris.github.io/listening-queue-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Christian Yang</itunes:author>
     <itunes:block>Yes</itunes:block>
@@ -20,6 +20,17 @@
       <title>Christian's Listening Queue</title>
       <link>https://kychris.github.io/listening-queue-podcast/</link>
     </image>
+    <item>
+      <title>Portfolio Update H2 2026</title>
+      <description>BOSS (The Unintuitive). Source: https://theunintuitive.com/p/portfolio-update-h2-2026.</description>
+      <link>https://theunintuitive.com/p/portfolio-update-h2-2026</link>
+      <enclosure url="https://kychris.github.io/listening-queue-podcast/episodes/portfolio-update-h2-2026.mp3" length="4947264" type="audio/mpeg" />
+      <guid isPermaLink="false">gid://listening-queue/portfolio-update-h2-2026</guid>
+      <pubDate>Sun, 29 Nov 2026 16:43:31 -0500</pubDate>
+      <itunes:duration>13:45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>BOSS (The Unintuitive)</itunes:author>
+    </item>
     <item>
       <title>War and Peace and War: Twenty Years After, Part II</title>
       <description>Peter Turchin. Source: https://peterturchin.substack.com/p/war-and-peace-and-war-twenty-years-df9.</description>
