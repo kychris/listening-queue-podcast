@@ -5,7 +5,7 @@
     <link>https://kychris.github.io/listening-queue-podcast/</link>
     <description>A private listening queue.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 17:14:40 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 17:43:21 -0500</lastBuildDate>
     <atom:link href="https://kychris.github.io/listening-queue-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Christian Yang</itunes:author>
     <itunes:block>Yes</itunes:block>
@@ -30,6 +30,7 @@
       <itunes:duration>12:52</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:author>BOSS (The Unintuitive)</itunes:author>
+      <itunes:image href="https://kychris.github.io/listening-queue-podcast/art/the-content-that-shaped-our-2026.jpg" />
     </item>
     <item>
       <title>Portfolio Update H2 2026</title>
@@ -41,6 +42,7 @@
       <itunes:duration>13:45</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:author>BOSS (The Unintuitive)</itunes:author>
+      <itunes:image href="https://kychris.github.io/listening-queue-podcast/art/portfolio-update-h2-2026.jpg" />
     </item>
     <item>
       <title>War and Peace and War: Twenty Years After, Part II</title>
@@ -52,6 +54,7 @@
       <itunes:duration>7:57</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:author>Peter Turchin</itunes:author>
+      <itunes:image href="https://kychris.github.io/listening-queue-podcast/art/war-and-peace-and-war-twenty-years-after-part-ii.jpg" />
     </item>
     <item>
       <title>The Rise and Fall and Rise of Islamic Caliphate in the Levant</title>
@@ -63,6 +66,7 @@
       <itunes:duration>10:13</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:author>Peter Turchin</itunes:author>
+      <itunes:image href="https://kychris.github.io/listening-queue-podcast/art/the-rise-and-fall-and-rise-of-islamic-caliphate-in-the-levant.jpg" />
     </item>
     <item>
       <title>Grain States, Horse Empires</title>
@@ -74,6 +78,7 @@
       <itunes:duration>13:41</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:author>Peter Turchin</itunes:author>
+      <itunes:image href="https://kychris.github.io/listening-queue-podcast/art/grain-states-horse-empires.jpg" />
     </item>
     <item>
       <title>The number of women you could have slept with will always be higher</title>
@@ -85,6 +90,7 @@
       <itunes:duration>5:45</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:author>Illimitable Man</itunes:author>
+      <itunes:image href="https://kychris.github.io/listening-queue-podcast/art/the-number-of-women-you-could-have-slept-with-will-always-be-higher.jpg" />
     </item>
     <item>
       <title>Lessons for your 20s pt 3</title>
@@ -96,6 +102,7 @@
       <itunes:duration>8:02</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:author>BOSS (@thebeautyofsaas)</itunes:author>
+      <itunes:image href="https://kychris.github.io/listening-queue-podcast/art/lessons-for-your-20s-pt-3.jpg" />
     </item>
     <item>
       <title>Scott Adams explained how to dopamine hack your brain for success</title>
@@ -107,6 +114,7 @@
       <itunes:duration>8:20</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:author>BowTiedTikTok</itunes:author>
+      <itunes:image href="https://kychris.github.io/listening-queue-podcast/art/scott-adams-explained-how-to-dopamine-hack-your-brain-for-success.jpg" />
     </item>
     <item>
       <title>How to fix your entire life in 1 day</title>
@@ -118,6 +126,7 @@
       <itunes:duration>31:44</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:author>Dan Koe (@thedankoe)</itunes:author>
+      <itunes:image href="https://kychris.github.io/listening-queue-podcast/art/how-to-fix-your-entire-life-in-1-day.jpg" />
     </item>
     <item>
       <title>Lessons for your 20s</title>
@@ -129,6 +138,7 @@
       <itunes:duration>6:50</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:author>BOSS (@thebeautyofsaas)</itunes:author>
+      <itunes:image href="https://kychris.github.io/listening-queue-podcast/art/lessons-for-your-20s.jpg" />
     </item>
     <item>
       <title>The no mind never stops testing reality</title>
@@ -140,6 +150,7 @@
       <itunes:duration>5:31</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:author>YOHAMI (@YOHAMI)</itunes:author>
+      <itunes:image href="https://kychris.github.io/listening-queue-podcast/art/the-no-mind-never-stops-testing-reality.jpg" />
     </item>
     <item>
       <title>Automate Anything with Grok Bot</title>
@@ -151,6 +162,7 @@
       <itunes:duration>11:30</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:author>lauren (@poteto)</itunes:author>
+      <itunes:image href="https://kychris.github.io/listening-queue-podcast/art/automate-anything-with-grok-bot.jpg" />
     </item>
     <item>
       <title>The golden rule: compliance before logistics</title>
@@ -162,6 +174,7 @@
       <itunes:duration>12:39</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:author>YOHAMI</itunes:author>
+      <itunes:image href="https://kychris.github.io/listening-queue-podcast/art/the-golden-rule-compliance-before-logistics.jpg" />
     </item>
     <item>
       <title>The success story your parents sold you was designed for a world that no longer exists</title>
@@ -173,6 +186,7 @@
       <itunes:duration>7:32</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:author>BOSS (@thebeautyofsaas)</itunes:author>
+      <itunes:image href="https://kychris.github.io/listening-queue-podcast/art/the-success-story-your-parents-sold-you.jpg" />
     </item>
     <item>
       <title>Boring people answer questions nobody asked</title>
@@ -184,6 +198,7 @@
       <itunes:duration>18:46</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:author>YOHAMI</itunes:author>
+      <itunes:image href="https://kychris.github.io/listening-queue-podcast/art/boring-people-answer-questions-nobody-asked.jpg" />
     </item>
   </channel>
 </rss>
