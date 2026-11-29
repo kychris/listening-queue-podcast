@@ -5,7 +5,7 @@
     <link>https://kychris.github.io/listening-queue-podcast/</link>
     <description>A private listening queue.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 11:29:58 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 20:44:41 -0500</lastBuildDate>
     <atom:link href="https://kychris.github.io/listening-queue-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Christian Yang</itunes:author>
     <itunes:block>Yes</itunes:block>
@@ -20,6 +20,17 @@
       <title>Christian's Listening Queue</title>
       <link>https://kychris.github.io/listening-queue-podcast/</link>
     </image>
+    <item>
+      <title>Lessons for your 20s pt 3</title>
+      <description>BOSS (@thebeautyofsaas). Source: https://x.com/thebeautyofsaas/status/2126751101475029406.</description>
+      <link>https://x.com/thebeautyofsaas/status/2126751101475029406</link>
+      <enclosure url="https://kychris.github.io/listening-queue-podcast/episodes/lessons-for-your-20s-pt-3.mp3" length="2894544" type="audio/mpeg" />
+      <guid isPermaLink="false">gid://listening-queue/x/2126751101475029406</guid>
+      <pubDate>Sat, 28 Nov 2026 20:44:41 -0500</pubDate>
+      <itunes:duration>8:02</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>BOSS (@thebeautyofsaas)</itunes:author>
+    </item>
     <item>
       <title>Scott Adams explained how to dopamine hack your brain for success</title>
       <description>BowTiedTikTok. Source: https://x.com/BowTiedTikTok/status/2125718956627640339. Audio taken from the original talking video.</description>
