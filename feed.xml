@@ -5,7 +5,7 @@
     <link>https://kychris.github.io/listening-queue-podcast/</link>
     <description>A private listening queue.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:23:16 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:19:49 -0500</lastBuildDate>
     <atom:link href="https://kychris.github.io/listening-queue-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Christian Yang</itunes:author>
     <itunes:block>Yes</itunes:block>
@@ -20,6 +20,18 @@
       <title>Christian's Listening Queue</title>
       <link>https://kychris.github.io/listening-queue-podcast/</link>
     </image>
+    <item>
+      <title>Loops You Can Trust</title>
+      <description>lauren (@poteto). Source: https://x.com/poteto/status/2069824386283319343.</description>
+      <link>https://x.com/poteto/status/2069824386283319343</link>
+      <enclosure url="https://kychris.github.io/listening-queue-podcast/episodes/loops-you-can-trust.mp3" length="8741756" type="audio/mpeg" />
+      <guid isPermaLink="false">gid://listening-queue/loops-you-can-trust</guid>
+      <pubDate>Mon, 30 Nov 2026 18:19:49 -0500</pubDate>
+      <itunes:duration>24:17</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>lauren (@poteto)</itunes:author>
+      <itunes:image href="https://kychris.github.io/listening-queue-podcast/art/loops-you-can-trust.jpg" />
+    </item>
     <item>
       <title>You are just 2 or 3 DMs away from changing your life</title>
       <description>BOSS (@thebeautyofsaas). Source: https://x.com/thebeautyofsaas/status/2127451621718376838.</description>
