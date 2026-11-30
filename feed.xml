@@ -5,7 +5,7 @@
     <link>https://kychris.github.io/listening-queue-podcast/</link>
     <description>A private listening queue.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 18:10:42 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:23:16 -0500</lastBuildDate>
     <atom:link href="https://kychris.github.io/listening-queue-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Christian Yang</itunes:author>
     <itunes:block>Yes</itunes:block>
@@ -20,6 +20,18 @@
       <title>Christian's Listening Queue</title>
       <link>https://kychris.github.io/listening-queue-podcast/</link>
     </image>
+    <item>
+      <title>You are just 2 or 3 DMs away from changing your life</title>
+      <description>BOSS (@thebeautyofsaas). Source: https://x.com/thebeautyofsaas/status/2127451621718376838.</description>
+      <link>https://x.com/thebeautyofsaas/status/2127451621718376838</link>
+      <enclosure url="https://kychris.github.io/listening-queue-podcast/episodes/you-are-just-2-or-3-dms-away-from-changing-your-life.mp3" length="1387532" type="audio/mpeg" />
+      <guid isPermaLink="false">gid://listening-queue/you-are-just-2-or-3-dms-away-from-changing-your-life</guid>
+      <pubDate>Mon, 30 Nov 2026 14:23:16 -0500</pubDate>
+      <itunes:duration>3:51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>BOSS (@thebeautyofsaas)</itunes:author>
+      <itunes:image href="https://kychris.github.io/listening-queue-podcast/art/you-are-just-2-or-3-dms-away-from-changing-your-life.jpg" />
+    </item>
     <item>
       <title>Everyone Is Showing You Who They Are. Learn to Read It.</title>
       <description>BOSS (The Unintuitive). Source: https://theunintuitive.com/p/how-to-read-people-before-it-costs-you.</description>
