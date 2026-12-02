@@ -5,7 +5,7 @@
     <link>https://kychris.github.io/listening-queue-podcast/</link>
     <description>A private listening queue.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 18:07:15 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 18:31:10 -0500</lastBuildDate>
     <atom:link href="https://kychris.github.io/listening-queue-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Christian Yang</itunes:author>
     <itunes:block>Yes</itunes:block>
@@ -20,6 +20,18 @@
       <title>Christian's Listening Queue</title>
       <link>https://kychris.github.io/listening-queue-podcast/</link>
     </image>
+    <item>
+      <title>Explainer: Twelve Terms in Plain Words</title>
+      <description>Daniel Miessler (@DanielMiessler), explainer. Source: https://x.com/DanielMiessler/status/2128248377808969870.</description>
+      <link>https://x.com/DanielMiessler/status/2128248377808969870</link>
+      <enclosure url="https://kychris.github.io/listening-queue-podcast/episodes/explainer-twelve-terms-in-plain-words.mp3" length="4689884" type="audio/mpeg" />
+      <guid isPermaLink="false">gid://listening-queue/explainer-twelve-terms-in-plain-words</guid>
+      <pubDate>Wed, 02 Dec 2026 18:31:10 -0500</pubDate>
+      <itunes:duration>13:02</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Daniel Miessler (@DanielMiessler), explainer</itunes:author>
+      <itunes:image href="https://kychris.github.io/listening-queue-podcast/art/explainer-twelve-terms-in-plain-words.jpg" />
+    </item>
     <item>
       <title>Your Desperate Texts Are Obvious</title>
       <description>YOHAMI (@YOHAMI). Source: https://x.com/YOHAMI/status/2128246964747968839.</description>
