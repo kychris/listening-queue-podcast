@@ -5,7 +5,7 @@
     <link>https://kychris.github.io/listening-queue-podcast/</link>
     <description>A private listening queue.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 09:42:50 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 14:23:30 -0500</lastBuildDate>
     <atom:link href="https://kychris.github.io/listening-queue-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Christian Yang</itunes:author>
     <itunes:block>Yes</itunes:block>
@@ -20,6 +20,18 @@
       <title>Christian's Listening Queue</title>
       <link>https://kychris.github.io/listening-queue-podcast/</link>
     </image>
+    <item>
+      <title>Field Notes 2026: What We Would Tell Ourselves a Year Ago</title>
+      <description>BOSS (The Unintuitive). Source: https://theunintuitive.com/p/field-notes-2026-what-we-would-tell-ourselves-year-ago.</description>
+      <link>https://theunintuitive.com/p/field-notes-2026-what-we-would-tell-ourselves-year-ago</link>
+      <enclosure url="https://kychris.github.io/listening-queue-podcast/episodes/field-notes-2026-what-we-would-tell-ourselves-a-year-ago.mp3" length="7739948" type="audio/mpeg" />
+      <guid isPermaLink="false">gid://listening-queue/field-notes-2026-what-we-would-tell-ourselves-a-year-ago</guid>
+      <pubDate>Sun, 06 Dec 2026 14:23:30 -0500</pubDate>
+      <itunes:duration>21:30</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>BOSS (The Unintuitive)</itunes:author>
+      <itunes:image href="https://kychris.github.io/listening-queue-podcast/art/field-notes-2026-what-we-would-tell-ourselves-a-year-ago.jpg" />
+    </item>
     <item>
       <title>Get in losers, we’re building AI</title>
       <description>George Hotz (geohot). Source: https://geohot.github.io/blog/jekyll/update/2026/12/01/get-in-losers-were-building-ai.html.</description>
