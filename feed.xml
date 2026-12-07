@@ -5,7 +5,7 @@
     <link>https://kychris.github.io/listening-queue-podcast/</link>
     <description>A private listening queue.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 14:23:30 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 15:00:03 -0500</lastBuildDate>
     <atom:link href="https://kychris.github.io/listening-queue-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Christian Yang</itunes:author>
     <itunes:block>Yes</itunes:block>
@@ -20,6 +20,18 @@
       <title>Christian's Listening Queue</title>
       <link>https://kychris.github.io/listening-queue-podcast/</link>
     </image>
+    <item>
+      <title>Ben Goertzel in 2018 on the technological singularity</title>
+      <description>Vancity Vice (@VanCityVice). Source: https://x.com/vancityvice/status/2129674561591689680. Audio taken from the original talking video.</description>
+      <link>https://x.com/vancityvice/status/2129674561591689680</link>
+      <enclosure url="https://kychris.github.io/listening-queue-podcast/episodes/ben-goertzel-in-2018-on-the-technological-singularity.mp3" length="1575434" type="audio/mpeg" />
+      <guid isPermaLink="false">gid://listening-queue/ben-goertzel-in-2018-on-the-technological-singularity</guid>
+      <pubDate>Mon, 07 Dec 2026 15:00:03 -0500</pubDate>
+      <itunes:duration>3:17</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Vancity Vice (@VanCityVice)</itunes:author>
+      <itunes:image href="https://kychris.github.io/listening-queue-podcast/art/ben-goertzel-in-2018-on-the-technological-singularity.jpg" />
+    </item>
     <item>
       <title>Field Notes 2026: What We Would Tell Ourselves a Year Ago</title>
       <description>BOSS (The Unintuitive). Source: https://theunintuitive.com/p/field-notes-2026-what-we-would-tell-ourselves-year-ago.</description>
