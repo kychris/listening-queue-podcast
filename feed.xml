@@ -5,7 +5,7 @@
     <link>https://kychris.github.io/listening-queue-podcast/</link>
     <description>A private listening queue.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 15:00:03 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 19:31:16 -0500</lastBuildDate>
     <atom:link href="https://kychris.github.io/listening-queue-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Christian Yang</itunes:author>
     <itunes:block>Yes</itunes:block>
@@ -20,6 +20,18 @@
       <title>Christian's Listening Queue</title>
       <link>https://kychris.github.io/listening-queue-podcast/</link>
     </image>
+    <item>
+      <title>Use This Mental Trick to Beat Approach Anxiety</title>
+      <description>YOHAMI (@YOHAMI). Source: https://x.com/YOHAMI/status/2130076642370535885. Audio taken from the original talking video.</description>
+      <link>https://x.com/YOHAMI/status/2130076642370535885</link>
+      <enclosure url="https://kychris.github.io/listening-queue-podcast/episodes/use-this-mental-trick-to-beat-approach-anxiety.mp3" length="1978764" type="audio/mpeg" />
+      <guid isPermaLink="false">gid://listening-queue/use-this-mental-trick-to-beat-approach-anxiety</guid>
+      <pubDate>Mon, 07 Dec 2026 19:31:16 -0500</pubDate>
+      <itunes:duration>4:07</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>YOHAMI (@YOHAMI)</itunes:author>
+      <itunes:image href="https://kychris.github.io/listening-queue-podcast/art/use-this-mental-trick-to-beat-approach-anxiety.jpg" />
+    </item>
     <item>
       <title>Ben Goertzel in 2018 on the technological singularity</title>
       <description>Vancity Vice (@VanCityVice). Source: https://x.com/vancityvice/status/2129674561591689680. Audio taken from the original talking video.</description>
