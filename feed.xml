@@ -5,7 +5,7 @@
     <link>https://kychris.github.io/listening-queue-podcast/</link>
     <description>A private listening queue.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 09:32:43 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 20:39:21 -0500</lastBuildDate>
     <atom:link href="https://kychris.github.io/listening-queue-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Christian Yang</itunes:author>
     <itunes:block>Yes</itunes:block>
@@ -20,6 +20,18 @@
       <title>Christian's Listening Queue</title>
       <link>https://kychris.github.io/listening-queue-podcast/</link>
     </image>
+    <item>
+      <title>Signs A Woman Will Destroy Your Peace</title>
+      <description>Stirling Cooper (@StirlingWisdom). Source: https://x.com/StirlingWisdom/status/2131510617085243664. Audio taken from the original talking video.</description>
+      <link>https://x.com/StirlingWisdom/status/2131510617085243664</link>
+      <enclosure url="https://kychris.github.io/listening-queue-podcast/episodes/signs-a-woman-will-destroy-your-peace.mp3" length="4004403" type="audio/mpeg" />
+      <guid isPermaLink="false">gid://listening-queue/signs-a-woman-will-destroy-your-peace</guid>
+      <pubDate>Sat, 12 Dec 2026 20:39:21 -0500</pubDate>
+      <itunes:duration>8:21</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Stirling Cooper (@StirlingWisdom)</itunes:author>
+      <itunes:image href="https://kychris.github.io/listening-queue-podcast/art/signs-a-woman-will-destroy-your-peace.jpg" />
+    </item>
     <item>
       <title>Grain States, Horse Empires II</title>
       <description>Peter Turchin. Source: https://peterturchin.substack.com/p/grain-states-horse-empires-ii.</description>
