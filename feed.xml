@@ -5,7 +5,7 @@
     <link>https://kychris.github.io/listening-queue-podcast/</link>
     <description>A private listening queue.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 14:01:12 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 19:08:49 -0500</lastBuildDate>
     <atom:link href="https://kychris.github.io/listening-queue-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Christian Yang</itunes:author>
     <itunes:block>Yes</itunes:block>
@@ -20,6 +20,18 @@
       <title>Christian's Listening Queue</title>
       <link>https://kychris.github.io/listening-queue-podcast/</link>
     </image>
+    <item>
+      <title>He Acted Like a Player—Then Became a Nice Guy</title>
+      <description>YOHAMI (@YOHAMI). Source: https://x.com/YOHAMI/status/2133224086407172111. Audio taken from the original talking video.</description>
+      <link>https://x.com/YOHAMI/status/2133224086407172111</link>
+      <enclosure url="https://kychris.github.io/listening-queue-podcast/episodes/he-acted-like-a-player-then-became-a-nice-guy.mp3" length="3043097" type="audio/mpeg" />
+      <guid isPermaLink="false">gid://listening-queue/he-acted-like-a-player-then-became-a-nice-guy</guid>
+      <pubDate>Wed, 16 Dec 2026 19:08:49 -0500</pubDate>
+      <itunes:duration>6:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>YOHAMI (@YOHAMI)</itunes:author>
+      <itunes:image href="https://kychris.github.io/listening-queue-podcast/art/he-acted-like-a-player-then-became-a-nice-guy.jpg" />
+    </item>
     <item>
       <title>I've Dated Hundreds Of Women - Here's The Brutal Truth Nobody Tells You</title>
       <description>The Real Game (@thereallgame). Source: https://x.com/thereallgame/status/2132951996982333797. Audio taken from the original talking video.</description>
