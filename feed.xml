@@ -5,7 +5,7 @@
     <link>https://kychris.github.io/listening-queue-podcast/</link>
     <description>A private listening queue.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 22:06:55 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 09:30:59 -0500</lastBuildDate>
     <atom:link href="https://kychris.github.io/listening-queue-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Christian Yang</itunes:author>
     <itunes:block>Yes</itunes:block>
@@ -20,6 +20,18 @@
       <title>Christian's Listening Queue</title>
       <link>https://kychris.github.io/listening-queue-podcast/</link>
     </image>
+    <item>
+      <title>Technofeudalism</title>
+      <description>George Hotz (geohot). Source: https://geohot.github.io/blog/jekyll/update/2026/12/15/technofeudalism.html.</description>
+      <link>https://geohot.github.io/blog/jekyll/update/2026/12/15/technofeudalism.html</link>
+      <enclosure url="https://kychris.github.io/listening-queue-podcast/episodes/technofeudalism.mp3" length="1184976" type="audio/mpeg" />
+      <guid isPermaLink="false">gid://listening-queue/technofeudalism</guid>
+      <pubDate>Sat, 19 Dec 2026 09:30:59 -0500</pubDate>
+      <itunes:duration>3:17</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>George Hotz (geohot)</itunes:author>
+      <itunes:image href="https://kychris.github.io/listening-queue-podcast/art/technofeudalism.jpg" />
+    </item>
     <item>
       <title>Her Patience With You Has an Expiration Date</title>
       <description>YOHAMI (@YOHAMI). Source: https://x.com/YOHAMI/status/2133394164255785227. Audio taken from the original talking video.</description>
