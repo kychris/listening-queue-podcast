@@ -5,7 +5,7 @@
     <link>https://kychris.github.io/listening-queue-podcast/</link>
     <description>A private listening queue.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 09:31:01 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 09:39:18 -0500</lastBuildDate>
     <atom:link href="https://kychris.github.io/listening-queue-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Christian Yang</itunes:author>
     <itunes:block>Yes</itunes:block>
@@ -20,6 +20,18 @@
       <title>Christian's Listening Queue</title>
       <link>https://kychris.github.io/listening-queue-podcast/</link>
     </image>
+    <item>
+      <title>Evolution of Peace</title>
+      <description>Peter Turchin. Source: https://peterturchin.substack.com/p/evolution-of-peace.</description>
+      <link>https://peterturchin.substack.com/p/evolution-of-peace</link>
+      <enclosure url="https://kychris.github.io/listening-queue-podcast/episodes/evolution-of-peace.mp3" length="4513392" type="audio/mpeg" />
+      <guid isPermaLink="false">gid://listening-queue/evolution-of-peace</guid>
+      <pubDate>Sat, 19 Dec 2026 09:39:18 -0500</pubDate>
+      <itunes:duration>12:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Peter Turchin</itunes:author>
+      <itunes:image href="https://kychris.github.io/listening-queue-podcast/art/evolution-of-peace.jpg" />
+    </item>
     <item>
       <title>I'M COMING WITH YOU</title>
       <description>George Hotz (geohot). Source: https://geohot.github.io/blog/jekyll/update/2026/12/17/coming-with-you.html.</description>
