@@ -5,7 +5,7 @@
     <link>https://kychris.github.io/listening-queue-podcast/</link>
     <description>A private listening queue.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 16:01:25 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:32:04 -0500</lastBuildDate>
     <atom:link href="https://kychris.github.io/listening-queue-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Christian Yang</itunes:author>
     <itunes:block>Yes</itunes:block>
@@ -20,6 +20,18 @@
       <title>Christian's Listening Queue</title>
       <link>https://kychris.github.io/listening-queue-podcast/</link>
     </image>
+    <item>
+      <title>Why Having More Power Can Make You Less Free</title>
+      <description>YOHAMI (@YOHAMI). Source: https://x.com/YOHAMI/status/2134442477302296899.</description>
+      <link>https://x.com/YOHAMI/status/2134442477302296899</link>
+      <enclosure url="https://kychris.github.io/listening-queue-podcast/episodes/why-having-more-power-can-make-you-less-free.mp3" length="3883404" type="audio/mpeg" />
+      <guid isPermaLink="false">gid://listening-queue/why-having-more-power-can-make-you-less-free</guid>
+      <pubDate>Sun, 20 Dec 2026 10:32:04 -0500</pubDate>
+      <itunes:duration>8:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>YOHAMI (@YOHAMI)</itunes:author>
+      <itunes:image href="https://kychris.github.io/listening-queue-podcast/art/why-having-more-power-can-make-you-less-free.jpg" />
+    </item>
     <item>
       <title>AI 10X in 2027</title>
       <description>Elad Gil (@eladgil). Source: https://blog.eladgil.com/p/ai-10x-in-2027. Shared on X: https://x.com/eladgil/status/2133665154470683001.</description>
