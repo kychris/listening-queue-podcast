@@ -5,7 +5,7 @@
     <link>https://kychris.github.io/listening-queue-podcast/</link>
     <description>A private listening queue.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 09:44:27 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 14:04:09 -0500</lastBuildDate>
     <atom:link href="https://kychris.github.io/listening-queue-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Christian Yang</itunes:author>
     <itunes:block>Yes</itunes:block>
@@ -20,6 +20,18 @@
       <title>Christian's Listening Queue</title>
       <link>https://kychris.github.io/listening-queue-podcast/</link>
     </image>
+    <item>
+      <title>Everyone Is Beautiful and No One Is Horny</title>
+      <description>Raquel S. Benedict (Blood Knife). Source: https://bloodknife.com/everyone-beautiful-no-one-horny/.</description>
+      <link>https://bloodknife.com/everyone-beautiful-no-one-horny/</link>
+      <enclosure url="https://kychris.github.io/listening-queue-podcast/episodes/everyone-is-beautiful-and-no-one-is-horny.mp3" length="9255980" type="audio/mpeg" />
+      <guid isPermaLink="false">gid://listening-queue/everyone-is-beautiful-and-no-one-is-horny</guid>
+      <pubDate>Sat, 26 Dec 2026 14:04:09 -0500</pubDate>
+      <itunes:duration>19:17</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Raquel S. Benedict (Blood Knife)</itunes:author>
+      <itunes:image href="https://kychris.github.io/listening-queue-podcast/art/everyone-is-beautiful-and-no-one-is-horny.jpg" />
+    </item>
     <item>
       <title>What Actually Signals Wealth Today</title>
       <description>BOSS (The Unintuitive). Source: https://theunintuitive.com/p/status-signals-you-cant-lease.</description>
