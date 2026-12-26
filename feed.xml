@@ -5,7 +5,7 @@
     <link>https://kychris.github.io/listening-queue-podcast/</link>
     <description>A private listening queue.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 10:32:04 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 09:44:27 -0500</lastBuildDate>
     <atom:link href="https://kychris.github.io/listening-queue-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Christian Yang</itunes:author>
     <itunes:block>Yes</itunes:block>
@@ -20,6 +20,54 @@
       <title>Christian's Listening Queue</title>
       <link>https://kychris.github.io/listening-queue-podcast/</link>
     </image>
+    <item>
+      <title>What Actually Signals Wealth Today</title>
+      <description>BOSS (The Unintuitive). Source: https://theunintuitive.com/p/status-signals-you-cant-lease.</description>
+      <link>https://theunintuitive.com/p/status-signals-you-cant-lease</link>
+      <enclosure url="https://kychris.github.io/listening-queue-podcast/episodes/what-actually-signals-wealth-today.mp3" length="10622828" type="audio/mpeg" />
+      <guid isPermaLink="false">gid://listening-queue/what-actually-signals-wealth-today</guid>
+      <pubDate>Sat, 26 Dec 2026 09:44:27 -0500</pubDate>
+      <itunes:duration>22:08</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>BOSS (The Unintuitive)</itunes:author>
+      <itunes:image href="https://kychris.github.io/listening-queue-podcast/art/what-actually-signals-wealth-today.jpg" />
+    </item>
+    <item>
+      <title>Do the Work or Stare at the Wall</title>
+      <description>BOSS (The Unintuitive). Source: https://theunintuitive.com/p/how-to-get-bored-enough-to-work.</description>
+      <link>https://theunintuitive.com/p/how-to-get-bored-enough-to-work</link>
+      <enclosure url="https://kychris.github.io/listening-queue-podcast/episodes/do-the-work-or-stare-at-the-wall.mp3" length="4307948" type="audio/mpeg" />
+      <guid isPermaLink="false">gid://listening-queue/do-the-work-or-stare-at-the-wall</guid>
+      <pubDate>Sat, 26 Dec 2026 09:44:27 -0500</pubDate>
+      <itunes:duration>8:58</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>BOSS (The Unintuitive)</itunes:author>
+      <itunes:image href="https://kychris.github.io/listening-queue-podcast/art/do-the-work-or-stare-at-the-wall.jpg" />
+    </item>
+    <item>
+      <title>Our Revolution: the Midterm Report I</title>
+      <description>Peter Turchin. Source: https://peterturchin.substack.com/p/our-revolution-the-midterm-report.</description>
+      <link>https://peterturchin.substack.com/p/our-revolution-the-midterm-report</link>
+      <enclosure url="https://kychris.github.io/listening-queue-podcast/episodes/our-revolution-the-midterm-report-i.mp3" length="5658284" type="audio/mpeg" />
+      <guid isPermaLink="false">gid://listening-queue/our-revolution-the-midterm-report-i</guid>
+      <pubDate>Sat, 26 Dec 2026 09:44:26 -0500</pubDate>
+      <itunes:duration>11:47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Peter Turchin</itunes:author>
+      <itunes:image href="https://kychris.github.io/listening-queue-podcast/art/our-revolution-the-midterm-report-i.jpg" />
+    </item>
+    <item>
+      <title>It's already too late</title>
+      <description>George Hotz (geohot). Source: https://geohot.github.io/blog/jekyll/update/2026/12/20/its-already-too-late.html.</description>
+      <link>https://geohot.github.io/blog/jekyll/update/2026/12/20/its-already-too-late.html</link>
+      <enclosure url="https://kychris.github.io/listening-queue-podcast/episodes/it-s-already-too-late.mp3" length="1667372" type="audio/mpeg" />
+      <guid isPermaLink="false">gid://listening-queue/it-s-already-too-late</guid>
+      <pubDate>Sat, 26 Dec 2026 09:44:26 -0500</pubDate>
+      <itunes:duration>3:28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>George Hotz (geohot)</itunes:author>
+      <itunes:image href="https://kychris.github.io/listening-queue-podcast/art/it-s-already-too-late.jpg" />
+    </item>
     <item>
       <title>Why Having More Power Can Make You Less Free</title>
       <description>YOHAMI (@YOHAMI). Source: https://x.com/YOHAMI/status/2134442477302296899.</description>
