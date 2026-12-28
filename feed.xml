@@ -5,7 +5,7 @@
     <link>https://kychris.github.io/listening-queue-podcast/</link>
     <description>A private listening queue.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:28:29 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:44:14 -0500</lastBuildDate>
     <atom:link href="https://kychris.github.io/listening-queue-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Christian Yang</itunes:author>
     <itunes:block>Yes</itunes:block>
@@ -20,6 +20,18 @@
       <title>Christian's Listening Queue</title>
       <link>https://kychris.github.io/listening-queue-podcast/</link>
     </image>
+    <item>
+      <title>Tao Lin on AI and the End of Human Employment</title>
+      <description>tombine (@0xtombine). Source: https://x.com/0xtombine/status/2137299327684952342.</description>
+      <link>https://x.com/0xtombine/status/2137299327684952342</link>
+      <enclosure url="https://kychris.github.io/listening-queue-podcast/episodes/tao-lin-on-ai-and-the-end-of-human-employment.mp3" length="4446604" type="audio/mpeg" />
+      <guid isPermaLink="false">gid://listening-queue/tao-lin-on-ai-and-the-end-of-human-employment</guid>
+      <pubDate>Mon, 28 Dec 2026 09:44:14 -0500</pubDate>
+      <itunes:duration>9:16</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>tombine (@0xtombine)</itunes:author>
+      <itunes:image href="https://kychris.github.io/listening-queue-podcast/art/tao-lin-on-ai-and-the-end-of-human-employment.jpg" />
+    </item>
     <item>
       <title>A Golden Age for the Living</title>
       <description>Satya Nadella (@satyanadella). Source: https://x.com/satyanadella/status/2137211713187713495.</description>
