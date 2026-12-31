@@ -5,7 +5,7 @@
     <link>https://kychris.github.io/listening-queue-podcast/</link>
     <description>A private listening queue.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:44:14 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 20:47:15 -0500</lastBuildDate>
     <atom:link href="https://kychris.github.io/listening-queue-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Christian Yang</itunes:author>
     <itunes:block>Yes</itunes:block>
@@ -20,6 +20,18 @@
       <title>Christian's Listening Queue</title>
       <link>https://kychris.github.io/listening-queue-podcast/</link>
     </image>
+    <item>
+      <title>I Work in Hollywood. Everyone Who Used to Make TV Is Now Secretly Training AI</title>
+      <description>Ruth Fowler (WIRED). Source: https://www.wired.com/story/i-work-in-hollywood-everyone-who-used-to-make-tv-now-training-ai/.</description>
+      <link>https://www.wired.com/story/i-work-in-hollywood-everyone-who-used-to-make-tv-now-training-ai/</link>
+      <enclosure url="https://kychris.github.io/listening-queue-podcast/episodes/i-work-in-hollywood-everyone-who-used-to-make-tv-is-now-secretly-training-ai.mp3" length="14666540" type="audio/mpeg" />
+      <guid isPermaLink="false">gid://listening-queue/i-work-in-hollywood-everyone-who-used-to-make-tv-is-now-secretly-training-ai</guid>
+      <pubDate>Wed, 30 Dec 2026 20:47:15 -0500</pubDate>
+      <itunes:duration>30:33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Ruth Fowler (WIRED)</itunes:author>
+      <itunes:image href="https://kychris.github.io/listening-queue-podcast/art/i-work-in-hollywood-everyone-who-used-to-make-tv-is-now-secretly-training-ai.jpg" />
+    </item>
     <item>
       <title>Tao Lin on AI and the End of Human Employment</title>
       <description>tombine (@0xtombine). Source: https://x.com/0xtombine/status/2137299327684952342.</description>
