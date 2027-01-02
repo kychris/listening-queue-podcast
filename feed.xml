@@ -5,7 +5,7 @@
     <link>https://kychris.github.io/listening-queue-podcast/</link>
     <description>A private listening queue.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 02 Jan 2027 09:33:33 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:40:59 -0500</lastBuildDate>
     <atom:link href="https://kychris.github.io/listening-queue-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Christian Yang</itunes:author>
     <itunes:block>Yes</itunes:block>
@@ -20,6 +20,18 @@
       <title>Christian's Listening Queue</title>
       <link>https://kychris.github.io/listening-queue-podcast/</link>
     </image>
+    <item>
+      <title>What Actually Changes in 2027 (And What to Do About It)</title>
+      <description>BOSS. Source: https://theunintuitive.com/p/predictions-for-2027-and-what-to-do-about-each.</description>
+      <link>https://theunintuitive.com/p/predictions-for-2027-and-what-to-do-about-each</link>
+      <enclosure url="https://kychris.github.io/listening-queue-podcast/episodes/what-actually-changes-in-2027-and-what-to-do-about-it.mp3" length="12393260" type="audio/mpeg" />
+      <guid isPermaLink="false">gid://listening-queue/what-actually-changes-in-2027-and-what-to-do-about-it</guid>
+      <pubDate>Sat, 02 Jan 2027 09:40:59 -0500</pubDate>
+      <itunes:duration>25:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>BOSS</itunes:author>
+      <itunes:image href="https://kychris.github.io/listening-queue-podcast/art/what-actually-changes-in-2027-and-what-to-do-about-it.jpg" />
+    </item>
     <item>
       <title>The Happy People of Sichuan</title>
       <description>Peter Turchin. Source: https://peterturchin.substack.com/p/the-happy-people-of-sichuan.</description>
